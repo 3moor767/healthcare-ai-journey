@@ -21,7 +21,7 @@ def normalise_scan(image: np.ndarray) -> np.ndarray:
     return total
 
 def plot_scan_analysis(raw_image: np.ndarray, norm_image: np.ndarray) -> None:
-    fig, axes = plt.subplots(1, 3, figsize=(15, 4))
+    fig, axes = plt.subplots(1, 4, figsize=(15, 4))
     #RAW X-Ray
     raw_plot = axes[0].imshow(raw_image, cmap = "gray")
     axes[0].set_title("RAW 12-Bit X-RAY")
@@ -40,6 +40,7 @@ def plot_scan_analysis(raw_image: np.ndarray, norm_image: np.ndarray) -> None:
 
     #Displaying
     plt.tight_layout()
+    plt.savefig("week-03-matplotlib-visualization/scan_fig")
     plt.show()
 
 
