@@ -20,9 +20,6 @@ A structured Python portfolio building foundational data science, image processi
 * **Focus:** Built multi-panel `Matplotlib` figures (`plt.subplots`) combining grayscale X-ray renders (`imshow`), pixel intensity histograms, diagnosis bar charts, and comparative age box plots after Min-Max `[0, 1]` normalisation.
 * **Clinical Findings:** Identified **class imbalance** (`6` Normal vs. `2` Tumor cases) and **patient age as a confounding variable** (older patients disproportionately represented in the Tumor group), highlighting shortcut-learning risks prior to model training.
 
-![Scan Analysis](healthcare-ai-journey/week-03-matplotlib-visualization/scan_fig.png)
-![Cohort Summary](healthcare-ai-journey/week-03-matplotlib-visualization/cohort_fig.png)
-
 ---
 
 ## 🚀 Running the Scripts
